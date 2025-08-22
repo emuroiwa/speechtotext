@@ -1,0 +1,73 @@
+{
+    "_comment": "Real-Time Transcription Application Configuration",
+    "_note": "Copy this to config.json and modify as needed",
+    
+    "audio_settings": {
+        "_comment": "Audio capture settings",
+        "sample_rate": 16000,
+        "channels": 1,
+        "chunk_size": 1024,
+        "audio_format": "int16",
+        "enhance_audio": true
+    },
+    
+    "recognition_settings": {
+        "_comment": "Speech recognition settings",
+        "recognition_engine": "google",
+        "language": "en-US",
+        "api_key": "",
+        "azure_key": "",
+        "aws_access_key": "",
+        "aws_secret_key": "",
+        "aws_region": "us-east-1",
+        "filter_profanity": false,
+        "confidence_threshold": 0.5
+    },
+    
+    "processing_settings": {
+        "_comment": "Audio processing settings",
+        "enable_timestamps": true,
+        "enable_speaker_id": false,
+        "silence_timeout": 2.0,
+        "max_audio_buffer_size": 100,
+        "processing_threads": 2
+    },
+    
+    "ui_settings": {
+        "_comment": "User interface settings",
+        "window_width": 800,
+        "window_height": 600,
+        "font_family": "Consolas",
+        "font_size": 11,
+        "theme": "default"
+    },
+    
+    "export_settings": {
+        "_comment": "Export and saving settings",
+        "default_export_format": "txt",
+        "include_metadata": true,
+        "auto_save": false,
+        "auto_save_interval": 300
+    },
+    
+    "advanced_settings": {
+        "_comment": "Advanced configuration options",
+        "enable_logging": true,
+        "log_level": "INFO",
+        "google_enabled": true,
+        "azure_enabled": false,
+        "aws_enabled": false,
+        "offline_enabled": false
+    },
+    
+    "_instructions": {
+        "sample_rate": "Audio quality: 8000, 16000, 22050, 44100, or 48000 Hz",
+        "channels": "1 for mono, 2 for stereo",
+        "chunk_size": "Buffer size: 512-8192 (lower = less latency, higher = more stable)",
+        "recognition_engine": "Options: google, azure, aws, offline",
+        "language": "Language codes: en-US, en-GB, es-ES, fr-FR, de-DE, etc.",
+        "api_key": "Get from Google Cloud Console (Speech-to-Text API)",
+        "azure_key": "Get from Azure Cognitive Services",
+        "confidence_threshold": "0.0 to 1.0 - minimum confidence for accepted results"
+    }
+}

@@ -1,0 +1,47 @@
+# Core Dependencies
+numpy>=1.21.0
+PyAudio>=0.2.11
+SpeechRecognition>=3.10.0
+
+# GUI Framework
+tkinter  # Usually included with Python
+
+# Audio Processing
+sounddevice>=0.4.4
+scipy>=1.7.0
+
+# Speech Recognition APIs
+google-cloud-speech>=2.16.0  # For Google Cloud Speech API
+azure-cognitiveservices-speech>=1.24.0  # For Azure Speech Services
+boto3>=1.24.0  # For AWS Transcribe
+
+# HTTP Requests
+requests>=2.28.0
+
+# Audio Format Support
+wave  # Usually included with Python
+pydub>=0.25.1  # For advanced audio processing
+
+# Threading and Async
+asyncio  # Usually included with Python
+
+# Optional: Offline Speech Recognition
+vosk>=0.3.45  # Lightweight offline speech recognition
+vosk-model-en-us-0.22  # English model for Vosk
+
+# Optional: Audio Enhancement
+noisereduce>=2.0.1  # Noise reduction
+librosa>=0.9.2  # Advanced audio analysis
+
+# Optional: Advanced Features
+python-json-logger>=2.0.4  # Structured logging
+typing-extensions>=4.3.0  # Type hints support
+
+# Development and Testing
+pytest>=7.0.0  # For running tests
+pytest-asyncio>=0.21.0  # Async testing support
+
+# Platform-specific audio drivers (install as needed)
+# Windows: pywin32>=228
+# Linux: portaudio19-dev (system package)
+# macOS: Usually works out of the box
